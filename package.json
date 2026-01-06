@@ -1,0 +1,24 @@
+{
+  "name": "hiking-utils",
+  "version": "1.0.0",
+  "description": "\"# -hiking-utils\"",
+  "main": "distanceUtils.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meir123piskerov/-hiking-utils.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/meir123piskerov/-hiking-utils/issues"
+  },
+  "homepage": "https://github.com/meir123piskerov/-hiking-utils#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
